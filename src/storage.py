@@ -2,7 +2,7 @@ from product import Product
 from errors import FileProblemError, InvalidDataError
 
 class Storage:
-    def __init__(self, filename="list.txt"):
+    def __init__(self, filename="data/list.txt"):
         self._products = {}
 
         with open(filename,"r",encoding="utf-8") as plik:
