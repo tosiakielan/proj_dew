@@ -6,3 +6,5 @@ class InvalidDataError(Exception):
     pass
 class FileProblemError(Exception):
     pass
+class InvalidCoin(Exception):
+    pass
